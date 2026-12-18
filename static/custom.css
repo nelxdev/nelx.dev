@@ -8,6 +8,24 @@
 :root {
   --line-height: 1.6;
   --page-width: 760px;
+
+  /* Fixes for upstream apollo bugs. This file loads after main.css, so these win.
+     - main.scss defines --header-font without a comma between the first two
+       families, which makes every `font-family: var(--header-font)` invalid and
+       silently drops headings/nav to the body font.
+     - --text-font/--code-font had no fallback at all. */
+  --header-font: "ZedDisplayFtl", "Space Grotesk", "Helvetica", sans-serif;
+  --text-font: "ZedTextFtl", sans-serif;
+  --code-font: "Jetbrains Mono", monospace;
+  --mono-text-font: "Jetbrains Mono", monospace;
+}
+
+/* The theme's global `img { border-radius: 0.5rem }` (_image.scss) also hits the
+   header logo; its `.logo > img` reset only unsets `border`, not `border-radius`.
+   An 8px radius on the ~86x24px wordmark was clipping its corners (the "n" and
+   the orange underscore). */
+.logo > img {
+  border-radius: 0;
 }
 
 main p {
