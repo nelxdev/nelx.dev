@@ -17,7 +17,7 @@ stylesheets = ["brand/tokens/tokens.css", "custom.css"]
 logo = "brand/nelx-wordmark-dark.svg"
 socials = [
     { name = "GitHub", url = "https://github.com/nelxdev", icon = "github" },
-    { name = "Bluesky", url = "https://bsky.app/profile/@nelx.dev", icon = "bluesky" },
+    { name = "Bluesky", url = "https://bsky.app/profile/nelx.dev", icon = "bluesky" },
     { name = "Email", url = "mailto:me@nelx.dev", icon = "email" },
 ]
 menu = [
