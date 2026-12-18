@@ -1,0 +1,15 @@
+:root.dark {
+  --bg-0: var(--nelx-ink);
+  --text-0: var(--nelx-paper);
+  --primary-color: var(--nelx-orange);
+  --hover-color: var(--nelx-paper);
+}
+
+:root {
+  --line-height: 1.6;
+  --page-width: 760px;
+}
+
+main p {
+  margin-block: 0 clamp(0.75rem, 2vw, 1.25rem);
+}
