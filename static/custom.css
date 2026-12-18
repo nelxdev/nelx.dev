@@ -20,11 +20,13 @@
   --mono-text-font: "Jetbrains Mono", monospace;
 }
 
-/* The theme's global `img { border-radius: 0.5rem }` (_image.scss) also hits the
-   header logo; its `.logo > img` reset only unsets `border`, not `border-radius`.
-   An 8px radius on the ~86x24px wordmark was clipping its corners (the "n" and
-   the orange underscore). */
-.logo > img {
+/* The theme's global `img { border-radius: 0.5rem }` (_image.scss) hits every
+   <img>, including all header nav icons; the theme's own resets only unset
+   `border`, never `border-radius`. An 8px radius clipped the ~86x24px wordmark's
+   corners (the "n" and the orange underscore) and rounds the 16x16px social
+   icons. No nav image should be rounded — this covers the logo, socials, and
+   the theme-toggle/search icons if they are ever enabled. */
+nav img {
   border-radius: 0;
 }
 
