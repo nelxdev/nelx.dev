@@ -28,5 +28,8 @@ menu = [
 
 
 [extra.analytics]
-enabled = false
+enabled = true
 
+[extra.analytics.umami]
+website_id = "8fca762f-ed4f-49a9-a46f-fbab2cd49b05"
+host_url = "https://umami.nelx.dev"
