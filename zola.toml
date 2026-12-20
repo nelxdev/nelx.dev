@@ -4,7 +4,8 @@ build_search_index = false
 theme = "apollo"
 taxonomies = [{ name = "tags" }]
 title = "nelx"
-description = "The personal site of nelx — a developer sharing what they're building, breaking, and learning."
+description = "The personal site of nelx, a developer sharing what they're building, breaking, and learning."
+default_language = "en"
 
 [markdown]
 
