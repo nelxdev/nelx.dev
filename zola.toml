@@ -22,6 +22,7 @@ socials = [
     { name = "Email", url = "mailto:me@nelx.dev", icon = "email" },
 ]
 menu = [
+    { name = "Projects", url = "/projects", weight = 0 },
     { name = "Blog", url = "/posts", weight = 1 },
     { name = "About", url = "/about", weight = 2 },
 ]
